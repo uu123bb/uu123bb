@@ -17,4 +17,5 @@
 - [CrossDX](https://github.com/StorageTing/CrossDX)
 
 ### 这里是 Side Project
-- [MarkTop - 本地的 Markdown 编辑器](https://github.com/uu123bb/MarkTop)
+- [MarkTop - 本地 Markdown 编辑器](https://github.com/uu123bb/MarkTop)
+- [MiniLrcMusicPlayer - 本地音乐播放器](https://github.com/uu123bb/MiniLrcMusicPlayer)
